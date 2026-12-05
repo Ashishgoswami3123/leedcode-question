@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0149-max-points-on-a-line](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0149-max-points-on-a-line) |
 | [0238-product-of-array-except-self](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0238-product-of-array-except-self) |
 | [0485-max-consecutive-ones](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0485-max-consecutive-ones) |
+| [0503-next-greater-element-ii](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0704-binary-search) |
 | [0867-transpose-matrix](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0867-transpose-matrix) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0020-valid-parentheses) |
 | [0143-reorder-list](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0234-palindrome-linked-list) |
+| [0503-next-greater-element-ii](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0503-next-greater-element-ii) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Depth-First Search
 |  |
@@ -220,4 +222,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0020-valid-parentheses) |
+## Monotonic Stack
+|  |
+| ------- |
+| [0503-next-greater-element-ii](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
