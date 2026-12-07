@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0507-perfect-number](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0507-perfect-number) |
 | [0509-fibonacci-number](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0509-fibonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/1295-find-numbers-with-even-number-of-digits) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
 ## Recursion
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0326-power-of-three](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0342-power-of-four) |
 | [0509-fibonacci-number](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0509-fibonacci-number) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2487-remove-nodes-from-linked-list](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/2487-remove-nodes-from-linked-list) |
 ## Array
 |  |
@@ -57,6 +59,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/1480-running-sum-of-1d-array) |
 | [1539-kth-missing-positive-number](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/1539-kth-missing-positive-number) |
 | [1672-richest-customer-wealth](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/1672-richest-customer-wealth) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/2529-maximum-count-of-positive-integer-and-negative-integer) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3866-first-unique-even-element](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/3866-first-unique-even-element) |
@@ -151,6 +154,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0258-add-digits](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0258-add-digits) |
 | [0867-transpose-matrix](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0867-transpose-matrix) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -242,4 +246,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0155-min-stack) |
+## Queue
+|  |
+| ------- |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/1823-find-the-winner-of-the-circular-game) |
 <!---LeetCode Topics End-->
