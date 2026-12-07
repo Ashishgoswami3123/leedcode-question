@@ -41,6 +41,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0035-search-insert-position) |
 | [0048-rotate-image](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0048-rotate-image) |
 | [0074-search-a-2d-matrix](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0074-search-a-2d-matrix) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0084-largest-rectangle-in-histogram) |
 | [0118-pascals-triangle](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0118-pascals-triangle) |
 | [0135-candy](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0135-candy) |
 | [0136-single-number](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0136-single-number) |
@@ -208,6 +209,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0020-valid-parentheses) |
+| [0084-largest-rectangle-in-histogram](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0084-largest-rectangle-in-histogram) |
 | [0143-reorder-list](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0143-reorder-list) |
 | [0234-palindrome-linked-list](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0234-palindrome-linked-list) |
 | [0503-next-greater-element-ii](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0503-next-greater-element-ii) |
@@ -228,6 +230,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Monotonic Stack
 |  |
 | ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0084-largest-rectangle-in-histogram) |
 | [0503-next-greater-element-ii](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0503-next-greater-element-ii) |
 | [2487-remove-nodes-from-linked-list](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/2487-remove-nodes-from-linked-list) |
+## Range Minimum/Maximum Query
+|  |
+| ------- |
+| [0084-largest-rectangle-in-histogram](https://github.com/Ashishgoswami3123/leedcode-question/tree/master/0084-largest-rectangle-in-histogram) |
 <!---LeetCode Topics End-->
