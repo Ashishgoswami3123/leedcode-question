@@ -8,18 +8,18 @@ class Solution {
     public  TreeNode build(int poslo,int poshi, int inlo, int inhi,int[] inorder ,int[]postorder ){
         
          if(poslo>poshi) return null;
-        // int val = postorder[poshi];
-        TreeNode root = new TreeNode( postorder[poshi]);
+        int val = postorder[poshi];
+        TreeNode root = new TreeNode(val);
         int r = -1;
         for(int i = inlo ;i<=inhi;i++){
-            if(inorder[i]== postorder[poshi]){
+            if(inorder[i]==val){
                 r = i;
                 break;
             }
         }
-    
-        root.left = build(poslo,poslo+(r-inlo)-1,inlo,r-1,inorder ,postorder);
-        root.right = build(poslo+(r-inlo),poshi-1,r+1,inhi,inorder ,postorder);
+        int count = (r-inlo);
+        root.left = build(poslo,poslo+count-1,inlo,r-1,inorder ,postorder);
+        root.right = build(poslo+count,poshi-1,r+1,inhi,inorder ,postorder);
       
         return root;
     
